@@ -1,0 +1,197 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --card-bg-color: hsl(225, 100%, 98%);
+  --heading-color: hsl(223, 47%, 23%);
+  --bg-btn-color: hsl(245, 75%, 52%);
+  --icon-color: hsl(224, 23%, 55%);
+}
+
+body {
+  position: relative;
+  background-image: url(..//images/pattern-background-desktop.svg);
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  background-size: contain;
+  background-color: #e1e9ff;
+  font-family: "Red Hat Display", sans-serif;
+}
+
+.card {
+  background-color: #ffffff;
+  width: 450px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.card .product {
+  padding: 20px;
+}
+
+.card img {
+  border-radius: 15px 15px 0px 0px;
+  width: 450px;
+}
+
+.card .product .product-text h1 {
+  color: var(--heading-color);
+  font-weight: 900;
+  font-size: 25px;
+  margin-top: 20px;
+}
+
+.card .product .product-text p {
+  color: var(--icon-color);
+  font-size: 16px;
+  margin: 15px 40px;
+  line-height: 24px;
+  font-weight: 500;
+}
+
+.card .product .plan {
+  display: flex;
+  align-items: center;
+  background-color: var(--card-bg-color);
+  padding: 25px;
+  gap: 20px;
+  margin: 20px 30px;
+  border-radius: 20px;
+}
+
+.card .product .plan h4 {
+  color: var(--heading-color);
+  line-height: 25px;
+}
+
+span {
+  color: var(--icon-color);
+  display: block;
+}
+
+.card .product .plan a {
+  font-weight: 700;
+  margin-left: 60px;
+}
+
+.card .product .plan img {
+  width: 50px;
+  animation-name: rolling;
+  animation-timing-function: linear;
+  animation-duration: 7s;
+  animation-iteration-count: infinite;
+}
+
+.btn button {
+  margin-top: 20px;
+  padding: 14px;
+  width: 350px;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  color: #ffffff;
+  font-weight: 900;
+  cursor: pointer;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  background-color: var(--bg-btn-color);
+  transition: 0.3s ease;
+  box-shadow: 0px 6px 20px #777;
+}
+
+.cancel {
+  display: inline-block;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  text-decoration: none;
+  font-weight: 900;
+  color: var(--icon-color);
+  transition: 0.3s ease;
+}
+
+.btn button:hover {
+  background-color: #1a1270;
+  box-shadow: 0px 6px 50px #777;
+}
+
+.cancel:hover {
+  color: #415775;
+}
+
+@keyframes rolling {
+    from {
+        transform: rotate(0deg);
+    }
+    
+    to {
+        transform: rotate(360deg);
+    }
+    
+}
+
+@media (max-width: 600px)  {
+  .card {
+    margin: auto;
+    background-color: #ffffff;
+    width: 330px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+  .card img {
+    border-radius: 15px 15px 0px 0px;
+    width: 330px;
+  }
+  .card .product .plan {
+    display: flex;
+    align-items: center;
+    background-color: var(--card-bg-color);
+    padding: 15px;
+    gap: 20px;
+    margin: 20px 5px;
+    border-radius: 20px;
+  }
+  .btn button {
+    margin-top: 20px;
+    padding: 14px;
+    width: 280px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    color: #ffffff;
+    font-weight: 900;
+    cursor: pointer;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    background-color: var(--bg-btn-color);
+    transition: 0.3s ease;
+    box-shadow: 0px 6px 20px #777;
+  }
+  .card .product .plan a {
+  font-weight: 700;
+  margin-left: 10px;
+}
+}
+
+/* @media (max-height:375px) {
+    .card {
+        display: flex;
+        flex-direction: row;
+    }
+} */
+
+
